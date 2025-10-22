@@ -1,0 +1,53 @@
+/* SIDERS - Stylesheet */
+:root{
+  --bg:#0b0b0b;
+  --card:#151515;
+  --accent:#6b3fa0;
+  --muted:#9b9b9b;
+  --white:#ffffff;
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Inter, system-ui, -apple-system, 'Poppins', Arial, sans-serif;background:var(--bg);color:var(--white);-webkit-font-smoothing:antialiased}
+.container{max-width:1100px;margin:0 auto;padding:20px}
+.header{border-bottom:1px solid rgba(255,255,255,0.04);position:sticky;top:0;background:linear-gradient(180deg, rgba(0,0,0,0.6), transparent)}
+.header-inner{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+.logo{font-weight:800;letter-spacing:2px;font-size:1.4rem}
+.nav a{color:var(--muted);margin-left:18px;text-decoration:none}
+.nav a:hover{color:var(--white)}
+
+.hero{padding:80px 0;text-align:center;background:linear-gradient(135deg,#111 0%, #1b1b1b 100%)}
+.hero h1{font-size:3.2rem;margin:0}
+.subtitle{opacity:0.9;margin-top:10px;color:var(--muted)}
+
+.btn{display:inline-block;padding:10px 20px;border-radius:999px;background:var(--white);color:var(--bg);text-decoration:none;border:none;cursor:pointer;font-weight:600}
+.btn.large{padding:14px 30px;font-size:1.05rem}
+.btn.outline{background:transparent;border:1px solid rgba(255,255,255,0.08);color:var(--white)}
+
+.productos-section{padding:50px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;margin-top:20px}
+.card{background:var(--card);padding:14px;border-radius:8px;overflow:hidden;border:1px solid rgba(255,255,255,0.03)}
+.card img{width:100%;height:220px;object-fit:cover;border-radius:6px;background:#222}
+.card h3{margin:12px 0 6px;font-size:1.05rem}
+.price{color:var(--accent);font-weight:700}
+
+.card .actions{display:flex;gap:10px;margin-top:10px}
+.card .actions .btn{flex:1;padding:8px 10px}
+
+.philosophy-section{padding:40px 0;color:var(--muted);line-height:1.6}
+
+.contact-form{display:flex;flex-direction:column;gap:12px;max-width:520px;margin-top:12px}
+.contact-form input,.contact-form textarea{padding:10px;border-radius:6px;border:1px solid rgba(255,255,255,0.04);background:#0a0a0a;color:var(--white)}
+.contact-form textarea{min-height:120px;resize:vertical}
+
+.footer{border-top:1px solid rgba(255,255,255,0.03);padding:20px 0;text-align:center;color:var(--muted);font-size:0.95rem;margin-top:40px}
+
+/* Cart panel */
+.cart-panel{position:fixed;right:18px;bottom:18px;width:360px;max-width:calc(100% - 40px);background:linear-gradient(180deg,#0f0f0f, #0a0a0a);border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,0.6);transform:translateY(120%);transition:transform .35s ease;z-index:9999;padding:12px;backdrop-filter:blur(4px)}
+.cart-panel.open{transform:translateY(0)}
+.cart-inner{padding:10px}
+.close-btn{position:absolute;right:10px;top:6px;background:transparent;border:none;color:var(--muted);font-size:22px;cursor:pointer}
+.cart-item{display:flex;gap:10px;align-items:center;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.02);margin-bottom:8px}
+.cart-item img{width:60px;height:60px;object-fit:cover;border-radius:6px}
+.cart-item .meta{flex:1}
+.cart-total{margin-top:8px;text-align:right;font-size:1.1rem}
+.small{font-size:0.9rem;color:var(--muted);margin-top:8px}

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SIDERS — Urban Biker Streetwear</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <div class="logo">SIDERS</div>
+      <nav class="nav">
+        <a href="#productos">Productos</a>
+        <a href="#philosophy">Filosofía</a>
+        <a href="#contacto">Contacto</a>
+        <a href="#cart" id="cart-btn">Carrito (<span id="cart-count">0</span>)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <h1>SIDERS</h1>
+        <p class="subtitle">Urban Biker Streetwear — Desde la costa, estilo PXM</p>
+        <a href="#productos" class="btn large">Shop Now</a>
+      </div>
+    </section>
+
+    <section id="productos" class="container productos-section">
+      <h2>Productos</h2>
+      <div class="grid" id="products-grid">
+        <!-- Productos agregados por script.js -->
+      </div>
+    </section>
+
+    <section id="philosophy" class="container philosophy-section">
+      <h2>Nuestra Filosofía</h2>
+      <p>SIDERS es una marca de ropa urbana style biker inspirada en la costa. Nacimos para crear prendas resistentes, autenticas y con actitud, pensadas para quienes viven la vida en la carretera y en la playa. Fusionamos estética biker con la vibra costera PXM — materiales durables, cortes atemporales y detalles que cuentan historias. Somos comunidad, libertad y estilo.</p>
+    </section>
+
+    <section id="contacto" class="container contacto-section">
+      <h2>Contacto & Redes</h2>
+      <p>Síguenos en Instagram: <a href="https://www.instagram.com/siders_drop/" target="_blank">@siders_drop</a></p>
+      <form id="contactForm" class="contact-form">
+        <input type="text" id="name" placeholder="Tu nombre" required />
+        <input type="email" id="email" placeholder="Tu correo" required />
+        <textarea id="message" placeholder="Tu mensaje" required></textarea>
+        <button type="submit" class="btn">Enviar</button>
+      </form>
+
+      <div class="payments">
+        <h3>Métodos de pago disponibles</h3>
+        <ul>
+          <li>Mercado Pago (integración opcional)</li>
+          <li>Transferencia bancaria</li>
+        </ul>
+        <p class="small">Para activar Mercado Pago real necesitas crear credenciales en Mercado Pago y seguir la guía incluida en el README.</p>
+      </div>
+    </section>
+  </main>
+
+  <aside id="cart" class="cart-panel" aria-hidden="true">
+    <div class="cart-inner">
+      <button id="close-cart" class="close-btn">×</button>
+      <h3>Tu Carrito</h3>
+      <div id="cart-items"></div>
+      <div class="cart-total">
+        <strong>Total: </strong><span id="cart-total">$0.00</span>
+      </div>
+      <div class="cart-actions">
+        <button id="checkout-mp" class="btn">Pagar con Mercado Pago</button>
+        <button id="checkout-transfer" class="btn outline">Pagar por Transferencia</button>
+      </div>
+    </div>
+  </aside>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2025 SIDERS — Urban Biker Streetwear</p>
+      <p class="small">Hecho para GitHub Pages / Netlify. Edita los archivos para personalizar.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
